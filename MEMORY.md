@@ -2,7 +2,7 @@
 
 This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code, and Codex.
 
-**Last Updated:** 2026-11-28 (nightly consolidation; re-reconciled against all `projects/` files; no project-file content changes since 2026-11-24; no status changes since 2026-11-04; ageing count now 80 days; Kumaraswamy and Sahu Saurabh remain removed from open/overdue lists; `projects/aitomate-systems.md` Sahu entry aligned to closed follow-up)
+**Last Updated:** 2026-11-28 (nightly consolidation, 19:00 IST run; re-reconciled against all `projects/` files; three operator-vs-vault discrepancies added under Open Discrepancies; no project-file content changes since 2026-11-24; no status changes since 2026-11-04; ageing count now 80 days; Kumaraswamy and Sahu Saurabh remain removed from open/overdue lists; `projects/aitomate-systems.md` Sahu entry aligned to closed follow-up)
 
 ---
 
@@ -128,6 +128,12 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 - **Migration deadline:** Gmail's third-party “Send as” SMTP method is temporary and is expected to end in January 2027. Migrate outbound mail to Google Workspace or a dedicated SMTP provider before then.
 
 ---
+
+## Open Discrepancies (flagged 2026-11-28 nightly run — needs Umesh confirmation)
+
+- **SSVInfra (Sanjay):** vault says Active, documentation pending. Operator note says project completed, handed over Nov'26, closed. Vault not changed until confirmed.
+- **Jaguar Villa (Basavaraj):** vault says engagement review pending. Operator note says Phase 1 done, MMT console credentials handed over Nov'26, Phase 2 open. Vault not changed until confirmed.
+- **Saurabh Divekar:** vault says Active client, action pending. Operator note says on hold Nov'26. Vault not changed until confirmed.
 
 ## Lessons Learned
 
