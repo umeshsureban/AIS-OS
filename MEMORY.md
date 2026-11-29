@@ -8,6 +8,12 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 
 ## Active Deals & Prospects
 
+### Kuber Finance (via Prasad Gadkari)
+- **Status:** New lead, 2026-11-29. Prasad Gadkari is working this deal to bring in Kuber Finance as a client.
+- **Action:** Regular follow-up required to close the project. No contact details yet (email/phone pending).
+- **HubSpot:** Deal "Kuber Finance (via Prasad Gadkari)" — stage: appointment scheduled.
+- **ClickUp:** https://app.clickup.com/t/14zbjdpv0yr
+
 ### Kumaraswamy
 - **Deal Stage:** CLOSED LOST in HubSpot (deal "Guruji - Kumarswamy", confirmed 2026-11-22). Went cold (Umesh update, 2026-11-04). No further follow-up.
 - **History:** Requirements discussed 2026-09-29 (their side: landing page; AITOmate: AI-enabled WhatsApp automation). No commercial terms or delivery dates were ever confirmed.

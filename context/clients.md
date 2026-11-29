@@ -50,6 +50,10 @@
 
 ## Leads and Prospects
 
+### Kuber Finance (via Prasad Gadkari)
+- **Status:** New lead, onboarded 2026-11-29 — Prasad Gadkari is working to bring in Kuber Finance.
+- **Action:** Regular follow-up needed to close the project.
+
 ### Kumaraswamy
 - **Location:** West Bengal, Siligudi, India
 - **Phone:** +91 9363751502
