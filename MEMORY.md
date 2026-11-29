@@ -10,7 +10,8 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 
 ### Kuber Finance (via Prasad Gadkari)
 - **Status:** New lead, 2026-11-29. Prasad Gadkari is working this deal to bring in Kuber Finance as a client.
-- **Action:** Regular follow-up required to close the project. No contact details yet (email/phone pending).
+- **Phone (Prasad Gadkari):** +91 77159 57139
+- **Action:** Regular follow-up required to close the project.
 - **HubSpot:** Deal "Kuber Finance (via Prasad Gadkari)" — stage: appointment scheduled.
 - **ClickUp:** https://app.clickup.com/t/14zbjdpv0yr
 
