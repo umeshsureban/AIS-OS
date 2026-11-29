@@ -1,25 +1,26 @@
 # Clients & Prospects
 
-> Stable client directory. For the latest cross-tool status and ageing actions, use [`MEMORY.md`](../MEMORY.md). Last reconciled against `MEMORY.md` (2026-10-28 consolidation): 2026-10-29. On any conflict, `MEMORY.md` governs.
+> Stable client directory. For the latest cross-tool status and ageing actions, use [`MEMORY.md`](../MEMORY.md). Last reconciled: 2026-11-29.
 
 ## Active Clients
-
-### Jaguar Villa (Basavaraj)
-- **Email:** jaguar.villas@gmail.com
-- **Status:** Engagement review and payment/status resolution pending
-- **Action:** Complete engagement review and obtain electricity bill for KYC
 
 ### SeedWise (Darshan)
 - **Email:** agrosaathi.it@gmail.com
 - **Status:** Active; second payment of ₹50,000 received
 - **Action:** Mobile app deployed to Google Play internal testing (2026-11-04). Next: closed testing, then production
 
-### SSVInfra (Sanjay)
-- **Status:** Active; documentation and email-accessibility issue pending
+### Texiri Solutions (Mutturaj Sarasheetty)
+- **Phone:** +91 90353 63509
+- **Website:** texiri.com
+- **Status:** New client, onboarded 28 Nov 2026 — agreed to build an Agentic AI Sales Team to increase sales
+- **Action:** Collect official + personal email (requested via WhatsApp); kickoff build Mon 30 Nov
+
+---
+
+## On Hold
 
 ### Saurabh Divekar
-- **Status:** Active
-- **Action:** Follow up for representative mobile number
+- **Status:** On hold (28 Nov 2026) — all ClickUp tasks tagged `on-hold`
 
 ---
 
@@ -37,6 +38,13 @@
 
 ### SoloWarrior (Parijat)
 - **Status:** Closed
+
+### Jaguar Villa (Basavaraj)
+- **Email:** jaguar.villas@gmail.com
+- **Status:** Closed — Phase 1 done, MMT/Goibibo console credentials handed over 28 Nov 2026. Phase 2 (WhatsApp automation, direct booking site, social) open for future discussion.
+
+### SSVInfra (Sanjay)
+- **Status:** Closed — all deliverables completed and handed over 28 Nov 2026
 
 ---
 
@@ -61,7 +69,7 @@
 
 ## Prospect Tracking
 
-Current stages live in `MEMORY.md`. Snapshot as of 2026-10-29:
+Current stages live in `MEMORY.md`. Snapshot as of 2026-11-29:
 
 | Name | Source | Stage |
 |------|--------|-------|
