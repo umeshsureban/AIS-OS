@@ -53,6 +53,7 @@
 ### Kuber Finance (via Prasad Gadkari)
 - **Status:** New lead, onboarded 2026-11-29 — Prasad Gadkari is working to bring in Kuber Finance.
 - **Phone (Prasad Gadkari):** +91 77159 57139
+- **Email (Prasad Gadkari):** marketing.canvass@gmail.com
 - **Action:** Regular follow-up needed to close the project.
 
 ### Kumaraswamy
