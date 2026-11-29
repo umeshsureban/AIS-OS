@@ -50,6 +50,12 @@
 
 ## Leads and Prospects
 
+### Aparna ji
+- **Status:** New prospect, onboarded 2026-11-29. Needs initial outreach/follow-up.
+- **Phone:** +91 83196 00904
+- **LinkedIn:** https://www.linkedin.com/in/aparnagurudiwan
+- **Instagram:** https://www.instagram.com/askaparna_
+
 ### Kuber Finance (via Prasad Gadkari)
 - **Status:** New lead, onboarded 2026-11-29 — Prasad Gadkari is working to bring in Kuber Finance.
 - **Phone (Prasad Gadkari):** +91 77159 57139

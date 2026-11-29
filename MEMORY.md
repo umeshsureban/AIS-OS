@@ -8,6 +8,13 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 
 ## Active Deals & Prospects
 
+### Aparna ji
+- **Status:** New prospect, 2026-11-29. Needs initial outreach/follow-up.
+- **Phone:** +91 83196 00904
+- **LinkedIn:** https://www.linkedin.com/in/aparnagurudiwan
+- **Instagram:** https://www.instagram.com/askaparna_
+- **ClickUp:** https://app.clickup.com/t/14zbjdpv0z2
+
 ### Kuber Finance (via Prasad Gadkari)
 - **Status:** New lead, 2026-11-29. Prasad Gadkari is working this deal to bring in Kuber Finance as a client.
 - **Phone (Prasad Gadkari):** +91 77159 57139
