@@ -1,68 +1,58 @@
 # AITOmate Systems — Internal Projects
 
+> Authority: `MEMORY.md` at repo root. This file reconciled to it on 2026-11-29 (nightly consolidation).
+
 ## Overview
 - **Space ID:** 90165717718
 - **Status:** Active
 - **Owner:** Umesh Sureban
 
-## Active Projects
+## Active Clients
 
-### VNA (Veteran NextGen Academy)
-- **Client:** Sravan Kumar
-- **Location:** Hyderabad
-- **Services:** GBP, LinkedIn, WhatsApp lead gen (50 students), review automation
-- **ClickUp Space:** Veteran NextGen Academy (90166519546)
-- **Status:** Closed
+### Darshan — SeedWise
+- **Email:** darshan.gunagaa@theseedwise.com (also agrosaathi.it@gmail.com)
+- **Status:** Active — payments received; app live on Google Play internal testing (2026-11-04). Next: closed testing → production.
 
-### Alan (Mark Industries)
-- **Services:** Supplement Engine AIOS on Whop
-- **Status:** Closed (free audit sent, no conversion)
+### Mutturaj Sarasheetty — Texiri Solutions
+- **Phone:** +91 90353 63509
+- **Status:** Active — onboarded 2026-11-28 (Agentic AI Sales Team). Kickoff build Mon 2026-11-30.
+- **Pending:** Collect official + personal email (requested via WhatsApp).
 
-### Jaguar Villa (Basavaraj)
-- **Email:** jaguar.villas@gmail.com
-- **Status:** Needs engagement review follow-up
-- **Action:** Request electricity bill for KYC documentation
+## On Hold
+- **Saurabh Divekar** — ON HOLD (Umesh confirmed 2026-11-28). Last recorded update 2026-09-09.
 
-### SeedWise (Darshan)
-- **Email:** agrosaathi.it@gmail.com
-- **Status:** Payments received (PhonePe/Darshan + ₹50k cash/Praveen) — app live on Google Play internal testing (2026-11-04); next: closed testing → production
+## Closed Clients
+- **VNA — Sravan Kumar** (Hyderabad): Closed.
+- **Alan — Mark Industries**: Closed (free audit sent, no conversion).
+- **SoloWarrior — Parijat**: Closed.
+- **Jaguar Villa — Basavaraj**: Closed 2026-11-28 (Phase 1 complete; Phase 2 open for future discussion).
+- **SSVInfra — Sanjay**: Closed 2026-11-28 (all deliverables handed over).
 
-### SSVInfra (Sanjay)
-- **Status:** Active client
+## Open Deals & Leads
 
-### Saurabh Divekar
-- **Status:** Active client
-
-### SoloWarrior (Parijat)
-- **Status:** Closed
-
----
-
-## New Leads
-
-### Anand Hiremath
-- **Location:** Australia
-- **Company:** Education SaaS
-- **Email:** anandp.hiremath@gmail.com
-- **Phone:** +61 415 181 698
-- **Deal Stage:** Dead — not agreed
-- **Status:** Demo video sent, no response
-
-### Kumaraswamy
-- **Location:** West Bengal, Siligudi, India
-- **Phone:** +91 9363751502
-- **Deal Stage:** CLOSED — went cold (2026-11-04). CRM stage not verified (last recorded: Appointment Scheduled, 20%)
-- **Status:** Requirements discussed 2026-09-29; no further action. See `MEMORY.md` and `projects/kumaraswamy.md`
-
-### Sahu Saurabh (follow-up closed 2026-11-04 — not a live deal)
-- **Source:** Friend of Sharanu
-- **Status:** Lead — follow-up task closed 2026-11-04 (not a live deal)
-- **Follow-up:** Closed (was Wednesday 2026-11-04)
+### Kuber Finance (via Prasad Gadkari)
+- **Status:** New lead, 2026-11-29. HubSpot stage: appointment scheduled. Regular follow-up required to close.
+- **Prasad Gadkari:** +91 77159 57139 · marketing.canvass@gmail.com
 
 ### Santosh Kulkarni
-- **Status:** Lead — follow-up needed (date TBD)
-- **Topic:** Client base + direction on AI for the business
+- **Status:** Lead — follow-up needed (date TBD). Topic: client base + AI direction for the business.
 
 ### Chetan Kulkarni
-- **Status:** Lead — follow-up needed (date TBD)
-- **Topic:** Client base + direction on AI for the business
+- **Status:** Lead — follow-up needed (date TBD). Topic: client base + AI direction for the business.
+
+### Sahu Saurabh
+- **Status:** Not a live deal. Follow-up task closed 2026-11-04.
+
+## Dead / Went Cold
+
+### Anand Hiremath — Education SaaS (Australia)
+- **Stage:** CLOSED LOST in HubSpot (confirmed 2026-11-29). Demo sent; offer not accepted. No active follow-up.
+
+### Kumaraswamy — Guruji automation (West Bengal)
+- **Stage:** CLOSED LOST in HubSpot (confirmed 2026-11-22). Went cold 2026-11-04. No further follow-up.
+
+## Referral Partners
+
+### Aparna ji — Dr. Aparna Gurudiwan
+- **Status:** Referral partner (confirmed 2026-11-29), not a direct client.
+- **Next:** Reach out to establish referral / co-marketing terms.

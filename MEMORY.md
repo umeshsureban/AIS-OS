@@ -113,12 +113,12 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 | Active Clients | 2 (Darshan/SeedWise, Mutturaj/Texiri) |
 | On Hold | 1 (Saurabh Divekar) |
 | Closed Clients | 5 (Sravan/VNA, Alan, Parijat, Basavaraj/Jaguar Villa, Sanjay/SSVInfra) |
-| Open Leads | 2 (Santosh Kulkarni, Chetan Kulkarni — date TBD) |
+| Open Leads | 3 (Santosh Kulkarni, Chetan Kulkarni — date TBD; Kuber Finance via Prasad Gadkari — appointment scheduled, regular follow-up) |
 | Dead / Went Cold | 2 (Anand Hiremath — not agreed; Kumaraswamy — went cold, closed 2026-11-04) |
 | Not Live (follow-up closed) | 1 (Sahu Saurabh — follow-up closed 2026-11-04) |
-| Total Tracked Client & Deal Records | 13 |
-| Total Deals / Prospects | 5 (Kumaraswamy, Sahu Saurabh, Santosh Kulkarni, Chetan Kulkarni, Anand Hiremath) |
-| Pending Action Items | 3 (Texiri: collect emails; Santosh 1; Chetan 1) |
+| Total Tracked Client & Deal Records | 14 (Aparna ji excluded — referral partner, not a client/deal) |
+| Total Deals / Prospects | 6 (Kumaraswamy, Sahu Saurabh, Santosh Kulkarni, Chetan Kulkarni, Anand Hiremath, Kuber Finance) |
+| Pending Action Items | 5 (Texiri: collect official + personal email, kickoff Mon 2026-11-30; Kuber Finance: regular follow-up to close; Santosh: set follow-up date; Chetan: set follow-up date; Aparna ji: outreach for referral terms) |
 | Ageing Action Groups (no update since 2026-09-09, or no follow-up date) | 2 (Santosh Kulkarni, Chetan Kulkarni) |
 | Explicitly Overdue Delivery Deadlines | 0 |
 | Overdue Scheduled-Outcome Capture | 0 (Kumaraswamy review item retired with the closed deal) |
