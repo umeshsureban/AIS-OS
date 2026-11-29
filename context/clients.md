@@ -50,14 +50,13 @@
 
 ## Leads and Prospects
 
-### Aparna ji
-- **Status:** New prospect, onboarded 2026-11-29. Needs initial outreach/follow-up.
-- **Name:** Dr. Aparna Gurudiwan
+### Aparna ji (Dr. Aparna Gurudiwan) — Referral Partner
+- **Status:** REFERRAL PARTNER (confirmed 2026-11-29), not a direct client.
 - **Phone:** +91 83196 00904
 - **Email:** dr.aparnagurudiwan@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/aparnagurudiwan
 - **Instagram:** https://www.instagram.com/askaparna_
-- **Profile:** AI-powered GTM consultant (medical-writer background), ~7K LinkedIn followers — positioning overlaps with AITOmate's own; likely referral/co-marketing fit, clarify angle before outreach.
+- **Profile:** AI-powered GTM consultant (medical-writer background), ~7K LinkedIn followers — positioning overlaps with AITOmate's own. Next: establish referral/co-marketing terms.
 
 ### Kuber Finance (via Prasad Gadkari)
 - **Status:** New lead, onboarded 2026-11-29 — Prasad Gadkari is working to bring in Kuber Finance.

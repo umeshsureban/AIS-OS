@@ -9,14 +9,15 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 ## Active Deals & Prospects
 
 ### Aparna ji
-- **Status:** New prospect, 2026-11-29. Needs initial outreach/follow-up.
+- **Status:** REFERRAL PARTNER (confirmed by Umesh, 2026-11-29) — not a direct client.
 - **Name:** Dr. Aparna Gurudiwan
 - **Phone:** +91 83196 00904
 - **Email:** dr.aparnagurudiwan@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/aparnagurudiwan
 - **Instagram:** https://www.instagram.com/askaparna_
 - **Website:** aparnagurudiwan.in / aparnagurudiwan.com
-- **Profile:** Doctor turned freelance medical writer, now AI-powered GTM (go-to-market) consultant. Services: Marketing Strategy, Business Consulting, Educational Consulting, Career Development Coaching. ~7K LinkedIn followers, India-based. Content heavily focused on AI agents/GTM automation/LinkedIn client acquisition — close to AITOmate's own positioning. Possible referral/co-marketing partner rather than a straight client — clarify angle before outreach.
+- **Profile:** Doctor turned freelance medical writer, now AI-powered GTM (go-to-market) consultant. Services: Marketing Strategy, Business Consulting, Educational Consulting, Career Development Coaching. ~7K LinkedIn followers, India-based. Content heavily focused on AI agents/GTM automation/LinkedIn client acquisition — close to AITOmate's own positioning.
+- **Next:** reach out to establish referral/co-marketing terms (cross-referrals, joint content, affiliate structure).
 - **ClickUp:** https://app.clickup.com/t/14zbjdpv0z2
 
 ### Kuber Finance (via Prasad Gadkari)
