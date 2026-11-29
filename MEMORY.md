@@ -9,9 +9,8 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 ## Active Deals & Prospects
 
 ### Kumaraswamy
-- **Deal Stage:** CLOSED — went cold (Umesh update, 2026-11-04). No further follow-up. The overdue 2026-10-03 review outcome capture is retired.
+- **Deal Stage:** CLOSED LOST in HubSpot (deal "Guruji - Kumarswamy", confirmed 2026-11-22). Went cold (Umesh update, 2026-11-04). No further follow-up.
 - **History:** Requirements discussed 2026-09-29 (their side: landing page; AITOmate: AI-enabled WhatsApp automation). No commercial terms or delivery dates were ever confirmed.
-- **Open item:** HubSpot deal not yet marked Closed Lost (pending Umesh approval).
 
 ### Sahu Saurabh
 - **Source:** Friend of Sharanu.
@@ -32,7 +31,7 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 - **Company:** Education SaaS
 - **Email:** anandp.hiremath@gmail.com; anandp.hiremath@googlemail.com
 - **Phone:** +61 415 181 698
-- **Deal Stage:** Dead — not agreed.
+- **Deal Stage:** CLOSED LOST in HubSpot (confirmed 2026-11-29; two deal records, both closedlost since 2026-09-29).
 - **Status:** Demo video sent; offer not accepted. No active follow-up.
 - **Reconciliation:** `projects/anand-hiremath.md` and `context/clients.md` were aligned to this stage on 2026-10-29. This file stays the authority until a new live CRM update is available.
 
