@@ -2,7 +2,7 @@
 
 This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code, and Codex.
 
-**Last Updated:** 2026-11-28 (nightly consolidation, 19:00 IST run; re-reconciled against all `projects/` files; three operator-vs-vault discrepancies added under Open Discrepancies; no project-file content changes since 2026-11-24; no status changes since 2026-11-04; ageing count now 80 days; Kumaraswamy and Sahu Saurabh remain removed from open/overdue lists; `projects/aitomate-systems.md` Sahu entry aligned to closed follow-up)
+**Last Updated:** 2026-11-29 (Umesh confirmed all three Open Discrepancies below — SSVInfra closed, Jaguar Villa Phase 1 closed, Saurabh Divekar on hold — and onboarded a new client, Texiri Solutions)
 
 ---
 
@@ -40,29 +40,25 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 
 ## Active Clients
 
-### Basavaraj (Jaguar Villa)
-- **Email:** jaguar.villas@gmail.com
-- **Status:** Engagement review pending; payment/status pending resolution.
-- **Last Recorded Update:** 2026-09-09 WhatsApp message requesting electricity bill.
-- **Actions:** Complete engagement-review follow-up; obtain electricity bill for KYC documentation — **PENDING / AGEING**.
-
 ### Darshan (SeedWise)
 - **Email:** darshan.gunagaa@theseedwise.com (also: agrosaathi.it@gmail.com)
 - **Status:** Active — payments received, including ₹50,000 via PhonePe and a second ₹50,000 cash payment via Praveen Mudhol.
 - **Current Delivery:** Mobile app is LIVE on Google Play for **internal testers** (Umesh update, 2026-11-04). Next: closed testing, then production. Contact address for the app: agrosaathi@aitomate.cloud.
 - **Company:** SEEDWISE TECHNOLOGIES PRIVATE LIMITED; GSTIN `29ABPCS3135F1Z3`; D-U-N-S reference `DR103120263631590130`.
 
-### Sanjay (SSVInfra)
-- **Primary Email:** sanjay@ssvinfra.net
-- **Projects Email:** projects@ssvinfra.net
-- **Status:** Active — documentation pending.
-- **Last Recorded Update:** 2026-09-09 WhatsApp to the new Jalandhar issue email address; Bheemu reported an email-accessibility issue.
-- **Actions:** Collect client documentation; resolve email-accessibility issue — **PENDING / AGEING**.
+### Mutturaj Sarasheetty (Texiri Solutions)
+- **Phone:** +91 90353 63509
+- **Website:** texiri.com
+- **Status:** New client, onboarded 2026-11-28 — agreed to build an Agentic AI Sales Team to increase sales.
+- **Action:** Collect official + personal email (requested via WhatsApp); kickoff build Mon 2026-11-30.
+
+---
+
+## On Hold
 
 ### Saurabh Divekar
-- **Status:** Active client.
-- **Last Recorded Update:** 2026-09-09; waiting for mobile number from Diwakar representative.
-- **Action:** Follow up for mobile number — **PENDING / AGEING**.
+- **Status:** ON HOLD (Umesh confirmed, 2026-11-28). All ClickUp tasks tagged `on-hold`.
+- **Last Recorded Update:** 2026-09-09; was waiting for mobile number from Diwakar representative.
 
 ---
 
@@ -80,27 +76,37 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 ### Parijat (SoloWarrior)
 - **Status:** Closed.
 
+### Basavaraj (Jaguar Villa)
+- **Email:** jaguar.villas@gmail.com
+- **Status:** CLOSED (Umesh confirmed, 2026-11-28) — Phase 1 complete, MMT/Goibibo extranet console credentials handed over directly to client. Phase 2 (WhatsApp automation, direct booking site, social management) open for future discussion.
+
+### Sanjay (SSVInfra)
+- **Primary Email:** sanjay@ssvinfra.net
+- **Projects Email:** projects@ssvinfra.net
+- **Status:** CLOSED (Umesh confirmed, 2026-11-28) — all deliverables completed and handed over.
+
 ---
 
 ## Pipeline Summary
 
 | Metric | Count |
 |--------|-------|
-| Active Clients | 4 (Basavaraj, Darshan/SeedWise, Sanjay/SSVInfra, Saurabh Divekar) |
-| Closed Clients | 3 (Sravan/VNA, Alan, Parijat) |
+| Active Clients | 2 (Darshan/SeedWise, Mutturaj/Texiri) |
+| On Hold | 1 (Saurabh Divekar) |
+| Closed Clients | 5 (Sravan/VNA, Alan, Parijat, Basavaraj/Jaguar Villa, Sanjay/SSVInfra) |
 | Open Leads | 2 (Santosh Kulkarni, Chetan Kulkarni — date TBD) |
 | Dead / Went Cold | 2 (Anand Hiremath — not agreed; Kumaraswamy — went cold, closed 2026-11-04) |
 | Not Live (follow-up closed) | 1 (Sahu Saurabh — follow-up closed 2026-11-04) |
-| Total Tracked Client & Deal Records | 12 |
+| Total Tracked Client & Deal Records | 13 |
 | Total Deals / Prospects | 5 (Kumaraswamy, Sahu Saurabh, Santosh Kulkarni, Chetan Kulkarni, Anand Hiremath) |
-| Pending Action Items (active clients + open leads) | 7 (Basavaraj 2, Sanjay 2, Saurabh 1, Santosh 1, Chetan 1; excludes HubSpot Closed Lost approval) |
-| Ageing Action Groups (no update since 2026-09-09, or no follow-up date) | 5 (Basavaraj, SSVInfra, Saurabh Divekar, Santosh Kulkarni, Chetan Kulkarni; 80 days as of 2026-11-28) |
+| Pending Action Items | 3 (Texiri: collect emails; Santosh 1; Chetan 1) |
+| Ageing Action Groups (no update since 2026-09-09, or no follow-up date) | 2 (Santosh Kulkarni, Chetan Kulkarni) |
 | Explicitly Overdue Delivery Deadlines | 0 |
 | Overdue Scheduled-Outcome Capture | 0 (Kumaraswamy review item retired with the closed deal) |
 
-**Deal-stage reconciliation:** `projects/anand-hiremath.md`, `projects/aitomate-systems.md`, and `context/clients.md` were aligned to the stages above on 2026-10-29. On any future conflict, this file governs until a new live CRM update is available.
+**Deal-stage reconciliation:** `projects/anand-hiremath.md`, `projects/aitomate-systems.md`, and `context/clients.md` were aligned to the stages above on 2026-11-29. On any future conflict, this file governs until a new live CRM update is available.
 
-**Ageing and overdue note:** Basavaraj, SSVInfra, and Saurabh Divekar have had no recorded update since 2026-09-09 (80 days as of 2026-11-28). Santosh and Chetan Kulkarni have no follow-up date set. Kumaraswamy (closed 2026-11-04) and Sahu Saurabh (follow-up closed 2026-11-04) are no longer tracked as overdue. SeedWise is current: internal testing live on Google Play as of 2026-11-04. No delivery action has a recorded due date, so the ageing groups are stalled rather than formally overdue.
+**Ageing and overdue note:** Basavaraj, SSVInfra closed and Saurabh Divekar put on hold (2026-11-28, Umesh confirmed) — no longer ageing/overdue. Santosh and Chetan Kulkarni still have no follow-up date set. Kumaraswamy (closed 2026-11-04) and Sahu Saurabh (follow-up closed 2026-11-04) are not tracked as overdue. SeedWise is current: internal testing live on Google Play as of 2026-11-04. Texiri just onboarded (2026-11-28), build kickoff Monday 2026-11-30.
 
 ---
 
@@ -129,11 +135,9 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 
 ---
 
-## Open Discrepancies (flagged 2026-11-28 nightly run — needs Umesh confirmation)
+## Open Discrepancies
 
-- **SSVInfra (Sanjay):** vault says Active, documentation pending. Operator note says project completed, handed over Nov'26, closed. Vault not changed until confirmed.
-- **Jaguar Villa (Basavaraj):** vault says engagement review pending. Operator note says Phase 1 done, MMT console credentials handed over Nov'26, Phase 2 open. Vault not changed until confirmed.
-- **Saurabh Divekar:** vault says Active client, action pending. Operator note says on hold Nov'26. Vault not changed until confirmed.
+None open — all three flagged in the 2026-11-28 nightly run (SSVInfra, Jaguar Villa, Saurabh Divekar) were confirmed by Umesh on 2026-11-29 and resolved above.
 
 ## Lessons Learned
 
