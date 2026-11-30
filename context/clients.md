@@ -8,6 +8,7 @@
 - **Email:** agrosaathi.it@gmail.com
 - **Status:** Active; second payment of ₹50,000 received
 - **Action:** Mobile app deployed to Google Play internal testing (2026-11-04). Next: closed testing, then production
+- **Product Manager:** Suraj (SeedWise PM) — needs to share the product list. Action pending, added 2026-11-30.
 
 ### Texiri Solutions (Mutturaj Sarasheetty)
 - **Phone:** +91 90353 63509

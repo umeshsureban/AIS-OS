@@ -63,6 +63,7 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 - **Email:** darshan.gunagaa@theseedwise.com (also: agrosaathi.it@gmail.com)
 - **Status:** Active — payments received, including ₹50,000 via PhonePe and a second ₹50,000 cash payment via Praveen Mudhol.
 - **Current Delivery:** Mobile app is LIVE on Google Play for **internal testers** (Umesh update, 2026-11-04). Next: closed testing, then production. Contact address for the app: agrosaathi@aitomate.cloud.
+- **Product Manager:** Suraj (SeedWise PM) — needs to share the product list with AITOmate. Action pending, added 2026-11-30. ClickUp: https://app.clickup.com/t/14zbjdpv472
 - **Company:** SEEDWISE TECHNOLOGIES PRIVATE LIMITED; GSTIN `29ABPCS3135F1Z3`; D-U-N-S reference `DR103120263631590130`.
 
 ### Mutturaj Sarasheetty (Texiri Solutions)
