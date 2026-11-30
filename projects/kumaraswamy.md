@@ -23,7 +23,7 @@ CRM stage not verified or updated.
 - **Sep 9:** Going to arrange meeting with his client
 
 ## Next Actions
-None. Deal closed (went cold) 2026-11-04. Re-open only if Kumaraswamy reaches out. HubSpot deal still needs Closed Lost marking (pending Umesh approval).
+None. Deal closed (went cold) 2026-11-04. Re-open only if Kumaraswamy reaches out. HubSpot deal confirmed CLOSED LOST on 2026-11-22 (per MEMORY.md, reconciled 2026-11-30).
 
 ## Notes
 - Referral through spiritual guru

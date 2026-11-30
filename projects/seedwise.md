@@ -12,6 +12,7 @@
 
 ## Current Action
 - App deployed to Google Play **internal testing** (2026-11-04). Next: closed testing → production.
+- Suraj (SeedWise PM) to share the product list with AITOmate — PENDING (added 2026-11-30). ClickUp: https://app.clickup.com/t/14zbjdpv472
 
 ## Company & Compliance Details (added 2026-10-30)
 - **Client email (Darshan):** darshan.gunagaa@theseedwise.com (also: agrosaathi.it@gmail.com)

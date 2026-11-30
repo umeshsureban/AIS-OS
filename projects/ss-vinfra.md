@@ -6,7 +6,9 @@
 - **Primary Email:** sanjay@ssvinfra.net
 - **Projects Email:** projects@ssvinfra.net
 
-## Status: Active — Documentation Pending
+## Status: CLOSED (Umesh confirmed 2026-11-28) — all deliverables completed and handed over.
+
+> Reconciled to MEMORY.md on 2026-11-30. The documentation-pending item below is legacy.
 
 ## Services Provided
 - Website: ssvinfra.aitomate.cloud (Wind & Solar EPC)
