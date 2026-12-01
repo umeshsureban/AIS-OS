@@ -2,7 +2,7 @@
 
 This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code, and Codex.
 
-**Last Updated:** 2026-11-30 (nightly consolidation) (Umesh confirmed all three Open Discrepancies below — SSVInfra closed, Jaguar Villa Phase 1 closed, Saurabh Divekar on hold — and onboarded a new client, Texiri Solutions)
+**Last Updated:** 2026-12-01 (nightly consolidation; no new project-file changes since 2026-11-30; Texiri kickoff overdue — see Open Discrepancies). Prior: 2026-11-30 (nightly consolidation) (Umesh confirmed all three Open Discrepancies below — SSVInfra closed, Jaguar Villa Phase 1 closed, Saurabh Divekar on hold — and onboarded a new client, Texiri Solutions)
 
 ---
 
@@ -131,9 +131,9 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 | Not Live (follow-up closed) | 1 (Sahu Saurabh — follow-up closed 2026-11-04) |
 | Total Tracked Client & Deal Records | 14 (Aparna ji excluded — referral partner, not a client/deal) |
 | Total Deals / Prospects | 6 (Kumaraswamy, Sahu Saurabh, Santosh Kulkarni, Chetan Kulkarni, Anand Hiremath, Kuber Finance) |
-| Pending Action Items | 6 (SeedWise/Suraj: share product list, added 2026-11-30; Texiri: collect official + personal email, kickoff Mon 2026-11-30 — due today; Kuber Finance: regular follow-up to close; Santosh: set follow-up date; Chetan: set follow-up date; Aparna ji: outreach for referral terms) |
+| Pending Action Items | 6 (SeedWise/Suraj: share product list, added 2026-11-30; Texiri: collect official + personal email, kickoff was due Mon 2026-11-30 — OVERDUE, no completion recorded; Kuber Finance: regular follow-up to close; Santosh: set follow-up date; Chetan: set follow-up date; Aparna ji: outreach for referral terms) |
 | Ageing Action Groups (no update since 2026-09-09, or no follow-up date) | 2 (Santosh Kulkarni, Chetan Kulkarni) |
-| Explicitly Overdue Delivery Deadlines | 0 |
+| Explicitly Overdue Delivery Deadlines | 1 (Texiri build kickoff, due 2026-11-30; no completion recorded as of 2026-12-01) |
 | Overdue Scheduled-Outcome Capture | 0 (Kumaraswamy review item retired with the closed deal) |
 
 **Deal-stage reconciliation:** `projects/anand-hiremath.md`, `projects/aitomate-systems.md`, and `context/clients.md` were aligned to the stages above on 2026-11-29. On any future conflict, this file governs until a new live CRM update is available.
@@ -169,7 +169,9 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 
 ## Open Discrepancies
 
-None open — all three flagged in the 2026-11-28 nightly run (SSVInfra, Jaguar Villa, Saurabh Divekar) were confirmed by Umesh on 2026-11-29 and resolved above.
+**2026-12-01 nightly:** Texiri kickoff (due 2026-11-30) has no completion record; Texiri official + personal email still not in vault. SeedWise product list (Suraj) still pending. Santosh/Chetan Kulkarni follow-up dates still unset. Open items (1)–(3) from 2026-11-30 remain open.
+
+None open from 2026-11-28 — all three flagged in the 2026-11-28 nightly run (SSVInfra, Jaguar Villa, Saurabh Divekar) were confirmed by Umesh on 2026-11-29 and resolved above.
 
 **2026-11-30 nightly:** Project files jaguar-villa, ss-vinfra, saurabh-divekar, kumaraswamy, seedwise reconciled to this file (stale status lines updated). Still open for Umesh: (1) `projects/showcase.md` is root-owned and its metrics are dated 2026-09-07 (shows 4 active / 3 closed / 6 pipeline; this file shows 2 / 5 / 6); (2) no `projects/texiri.md` exists for the new Texiri client; (3) Jaguar Villa KYC electricity-bill request in its project file is unverified — confirm if still needed.
 
