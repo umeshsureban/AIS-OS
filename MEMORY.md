@@ -59,7 +59,7 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 
 ## Vendors & Outgoing Payments (AITOmate's own spend)
 
-### Relay OS (RN Mahajan) — AI Automation Agency setup
+### Relay OS (Aryan Mahajan) — AI Automation Agency setup
 - **Payment 1:** $3,800 (initial)
 - **Payment 2:** $2,100, ~2 months after Payment 1
 - **Total paid so far:** $5,900
