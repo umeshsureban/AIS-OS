@@ -2,7 +2,7 @@
 
 This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code, and Codex.
 
-**Last Updated:** 2026-12-01 (nightly consolidation; no new project-file changes since 2026-11-30; Texiri kickoff overdue — see Open Discrepancies). Prior: 2026-11-30 (nightly consolidation) (Umesh confirmed all three Open Discrepancies below — SSVInfra closed, Jaguar Villa Phase 1 closed, Saurabh Divekar on hold — and onboarded a new client, Texiri Solutions)
+**Last Updated:** 2026-12-02 (nightly consolidation; Kuber Finance outcome reported by Umesh — see Open Discrepancies; Texiri kickoff still overdue). Prior: 2026-12-01 (nightly; no project-file changes). Prior: 2026-11-30 (nightly consolidation) (Umesh confirmed all three Open Discrepancies below — SSVInfra closed, Jaguar Villa Phase 1 closed, Saurabh Divekar on hold — and onboarded a new client, Texiri Solutions)
 
 ---
 
@@ -21,10 +21,10 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 - **ClickUp:** https://app.clickup.com/t/14zbjdpv0z2
 
 ### Kuber Finance (via Prasad Gadkari)
-- **Status:** New lead, 2026-11-29. Prasad Gadkari is working this deal to bring in Kuber Finance as a client.
+- **Status:** CLOSED-WON per Umesh (reported 2026-12-02 nightly) — ₹5L + GST deal, accepted 2026-12-01. Brought in by Prasad Gadkari. HubSpot/ClickUp not yet updated (last CRM stage seen: appointment scheduled, 2026-11-29).
 - **Phone (Prasad Gadkari):** +91 77159 57139
 - **Email (Prasad Gadkari):** marketing.canvass@gmail.com
-- **Action:** Regular follow-up required to close the project.
+- **Action:** Confirm invoice + onboarding start for the ₹5L + GST deal; update HubSpot stage to closed-won.
 - **HubSpot:** Deal "Kuber Finance (via Prasad Gadkari)" — stage: appointment scheduled.
 - **ClickUp:** https://app.clickup.com/t/14zbjdpv0yr
 
@@ -123,15 +123,15 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 
 | Metric | Count |
 |--------|-------|
-| Active Clients | 2 (Darshan/SeedWise, Mutturaj/Texiri) |
+| Active Clients | 3 (Darshan/SeedWise, Mutturaj/Texiri, Kuber Finance — closed-won per Umesh 2026-12-01; CRM pending) |
 | On Hold | 1 (Saurabh Divekar) |
 | Closed Clients | 5 (Sravan/VNA, Alan, Parijat, Basavaraj/Jaguar Villa, Sanjay/SSVInfra) |
-| Open Leads | 3 (Santosh Kulkarni, Chetan Kulkarni — date TBD; Kuber Finance via Prasad Gadkari — appointment scheduled, regular follow-up) |
+| Open Leads | 2 (Santosh Kulkarni, Chetan Kulkarni — date TBD) |
 | Dead / Went Cold | 2 (Anand Hiremath — not agreed; Kumaraswamy — went cold, closed 2026-11-04) |
 | Not Live (follow-up closed) | 1 (Sahu Saurabh — follow-up closed 2026-11-04) |
 | Total Tracked Client & Deal Records | 14 (Aparna ji excluded — referral partner, not a client/deal) |
 | Total Deals / Prospects | 6 (Kumaraswamy, Sahu Saurabh, Santosh Kulkarni, Chetan Kulkarni, Anand Hiremath, Kuber Finance) |
-| Pending Action Items | 6 (SeedWise/Suraj: share product list, added 2026-11-30; Texiri: collect official + personal email, kickoff was due Mon 2026-11-30 — OVERDUE, no completion recorded; Kuber Finance: regular follow-up to close; Santosh: set follow-up date; Chetan: set follow-up date; Aparna ji: outreach for referral terms) |
+| Pending Action Items | 6 (SeedWise/Suraj: share product list, added 2026-11-30; Texiri: collect official + personal email, kickoff was due Mon 2026-11-30 — OVERDUE, no completion recorded; Kuber Finance: confirm invoice/onboarding and update HubSpot to closed-won; Santosh: set follow-up date; Chetan: set follow-up date; Aparna ji: outreach for referral terms) |
 | Ageing Action Groups (no update since 2026-09-09, or no follow-up date) | 2 (Santosh Kulkarni, Chetan Kulkarni) |
 | Explicitly Overdue Delivery Deadlines | 1 (Texiri build kickoff, due 2026-11-30; no completion recorded as of 2026-12-01) |
 | Overdue Scheduled-Outcome Capture | 0 (Kumaraswamy review item retired with the closed deal) |
@@ -168,6 +168,8 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 ---
 
 ## Open Discrepancies
+
+**2026-12-02 nightly:** (1) Kuber Finance: Umesh reports closed-won (₹5L + GST, accepted 2026-12-01), but HubSpot still shows appointment scheduled and `projects/aitomate-systems.md` still says New lead — CRM and vault need updating; moved from Open Leads to Active Clients above. (2) Texiri kickoff (due 2026-11-30) still has no completion record; official + personal email still missing. (3) SeedWise product list (Suraj) still pending. (4) Santosh/Chetan Kulkarni follow-up dates still unset. (5) Still open from 2026-11-30: showcase.md metrics stale and root-owned; no `projects/texiri.md`; Jaguar Villa KYC bill request unverified.
 
 **2026-12-01 nightly:** Texiri kickoff (due 2026-11-30) has no completion record; Texiri official + personal email still not in vault. SeedWise product list (Suraj) still pending. Santosh/Chetan Kulkarni follow-up dates still unset. Open items (1)–(3) from 2026-11-30 remain open.
 
