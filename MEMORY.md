@@ -2,7 +2,7 @@
 
 This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code, and Codex.
 
-**Last Updated:** 2026-12-02 (nightly consolidation; Kuber Finance outcome reported by Umesh — see Open Discrepancies; Texiri kickoff still overdue). Prior: 2026-12-01 (nightly; no project-file changes). Prior: 2026-11-30 (nightly consolidation) (Umesh confirmed all three Open Discrepancies below — SSVInfra closed, Jaguar Villa Phase 1 closed, Saurabh Divekar on hold — and onboarded a new client, Texiri Solutions)
+**Last Updated:** 2026-12-03 (nightly consolidation; no new project inputs since 2026-12-02; Texiri kickoff now 3 days overdue; Kuber CRM still not updated). Prior: 2026-12-02 (nightly consolidation; Kuber Finance outcome reported by Umesh — see Open Discrepancies; Texiri kickoff still overdue). Prior: 2026-12-01 (nightly; no project-file changes). Prior: 2026-11-30 (nightly consolidation) (Umesh confirmed all three Open Discrepancies below — SSVInfra closed, Jaguar Villa Phase 1 closed, Saurabh Divekar on hold — and onboarded a new client, Texiri Solutions)
 
 ---
 
@@ -168,6 +168,8 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 ---
 
 ## Open Discrepancies
+
+**2026-12-03 nightly:** No new inputs in project files or this file since 2026-12-02. Carried forward: (1) Kuber Finance CRM/invoice/onboarding; (2) Texiri kickoff OVERDUE (due 2026-11-30) and official + personal email still missing (requested 2026-11-28); (3) SeedWise product list (Suraj) pending since 2026-11-30; (4) Santosh/Chetan Kulkarni follow-up dates unset; (5) Aparna ji referral-terms outreach not started; (6) `projects/showcase.md` root-owned with 2026-09-07 metrics; (7) Jaguar Villa KYC bill unverified. Upcoming: Gmail "Send as" SMTP expected to end January 2027 — migrate before then.
 
 **2026-12-02 nightly:** (1) Kuber Finance: Umesh reports closed-won (₹5L + GST, accepted 2026-12-01), but HubSpot still shows appointment scheduled and `projects/aitomate-systems.md` still says New lead — CRM and vault need updating; moved from Open Leads to Active Clients above. (2) Texiri kickoff (due 2026-11-30) still has no completion record; official + personal email still missing. (3) SeedWise product list (Suraj) still pending. (4) Santosh/Chetan Kulkarni follow-up dates still unset. (5) Still open from 2026-11-30: showcase.md metrics stale and root-owned; no `projects/texiri.md`; Jaguar Villa KYC bill request unverified.
 

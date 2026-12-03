@@ -31,7 +31,7 @@
 ## Open Deals & Leads
 
 ### Kuber Finance (via Prasad Gadkari)
-- **Status:** New lead, 2026-11-29. HubSpot stage: appointment scheduled. Regular follow-up required to close.
+- **Status:** CLOSED-WON per Umesh (2026-12-02) — ₹5L + GST deal, accepted 2026-12-01. HubSpot still shows appointment scheduled (last seen 2026-11-29); CRM update and invoice/onboarding confirmation pending. Reconciled to MEMORY.md on 2026-12-03.
 - **Prasad Gadkari:** +91 77159 57139 · marketing.canvass@gmail.com
 
 ### Santosh Kulkarni
