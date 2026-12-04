@@ -2,7 +2,7 @@
 
 This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code, and Codex.
 
-**Last Updated:** 2026-12-03 (nightly consolidation; no new project inputs since 2026-12-02; Texiri kickoff now 3 days overdue; Kuber CRM still not updated). Prior: 2026-12-02 (nightly consolidation; Kuber Finance outcome reported by Umesh — see Open Discrepancies; Texiri kickoff still overdue). Prior: 2026-12-01 (nightly; no project-file changes). Prior: 2026-11-30 (nightly consolidation) (Umesh confirmed all three Open Discrepancies below — SSVInfra closed, Jaguar Villa Phase 1 closed, Saurabh Divekar on hold — and onboarded a new client, Texiri Solutions)
+**Last Updated:** 2026-12-04 (nightly consolidation; no new project inputs since 2026-12-02; Texiri kickoff now 4 days overdue; Kuber CRM still not updated). Prior: 2026-12-03 (nightly consolidation; no new project inputs since 2026-12-02; Texiri kickoff now 3 days overdue; Kuber CRM still not updated). Prior: 2026-12-02 (nightly consolidation; Kuber Finance outcome reported by Umesh — see Open Discrepancies; Texiri kickoff still overdue). Prior: 2026-12-01 (nightly; no project-file changes). Prior: 2026-11-30 (nightly consolidation) (Umesh confirmed all three Open Discrepancies below — SSVInfra closed, Jaguar Villa Phase 1 closed, Saurabh Divekar on hold — and onboarded a new client, Texiri Solutions)
 
 ---
 
@@ -168,6 +168,8 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 ---
 
 ## Open Discrepancies
+
+**2026-12-04 nightly:** No new inputs in project files or this file since 2026-12-02. Carried forward unchanged: items (1)–(7) from 2026-12-03 below. Ageing: Texiri kickoff 4 days overdue; Kuber Finance closed-won 3 days with CRM/invoice still open; Santosh/Chetan follow-up dates unset.
 
 **2026-12-03 nightly:** No new inputs in project files or this file since 2026-12-02. Carried forward: (1) Kuber Finance CRM/invoice/onboarding; (2) Texiri kickoff OVERDUE (due 2026-11-30) and official + personal email still missing (requested 2026-11-28); (3) SeedWise product list (Suraj) pending since 2026-11-30; (4) Santosh/Chetan Kulkarni follow-up dates unset; (5) Aparna ji referral-terms outreach not started; (6) `projects/showcase.md` root-owned with 2026-09-07 metrics; (7) Jaguar Villa KYC bill unverified. Upcoming: Gmail "Send as" SMTP expected to end January 2027 — migrate before then.
 
