@@ -18,6 +18,10 @@
 - **Status:** Active — onboarded 2026-11-28 (Agentic AI Sales Team). Kickoff build Mon 2026-11-30.
 - **Pending:** Collect official + personal email (requested via WhatsApp).
 
+### Kuber Finance (via Prasad Gadkari)
+- **Status:** CLOSED-WON per Umesh (2026-12-02) — ₹5L + GST deal, accepted 2026-12-01. HubSpot still shows appointment scheduled (last seen 2026-11-29); CRM update and invoice/onboarding confirmation pending. Reconciled to MEMORY.md on 2026-12-06.
+- **Prasad Gadkari:** +91 77159 57139 · marketing.canvass@gmail.com
+
 ## On Hold
 - **Saurabh Divekar** — ON HOLD (Umesh confirmed 2026-11-28). Last recorded update 2026-09-09.
 
@@ -29,10 +33,6 @@
 - **SSVInfra — Sanjay**: Closed 2026-11-28 (all deliverables handed over).
 
 ## Open Deals & Leads
-
-### Kuber Finance (via Prasad Gadkari)
-- **Status:** CLOSED-WON per Umesh (2026-12-02) — ₹5L + GST deal, accepted 2026-12-01. HubSpot still shows appointment scheduled (last seen 2026-11-29); CRM update and invoice/onboarding confirmation pending. Reconciled to MEMORY.md on 2026-12-03.
-- **Prasad Gadkari:** +91 77159 57139 · marketing.canvass@gmail.com
 
 ### Santosh Kulkarni
 - **Status:** Lead — follow-up needed (date TBD). Topic: client base + AI direction for the business.

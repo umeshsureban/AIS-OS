@@ -2,7 +2,7 @@
 
 This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code, and Codex.
 
-**Last Updated:** 2026-12-05 (nightly consolidation; no new project inputs since 2026-12-02; Texiri kickoff now 5 days overdue; Kuber CRM still not updated). Prior: 2026-12-04 (nightly consolidation; no new project inputs since 2026-12-02; Texiri kickoff now 4 days overdue; Kuber CRM still not updated). Prior: 2026-12-03 (nightly consolidation; no new project inputs since 2026-12-02; Texiri kickoff now 3 days overdue; Kuber CRM still not updated). Prior: 2026-12-02 (nightly consolidation; Kuber Finance outcome reported by Umesh — see Open Discrepancies; Texiri kickoff still overdue). Prior: 2026-12-01 (nightly; no project-file changes). Prior: 2026-11-30 (nightly consolidation) (Umesh confirmed all three Open Discrepancies below — SSVInfra closed, Jaguar Villa Phase 1 closed, Saurabh Divekar on hold — and onboarded a new client, Texiri Solutions)
+**Last Updated:** 2026-12-06 (nightly consolidation; no new project inputs since 2026-12-02; Texiri kickoff now 6 days overdue; Kuber CRM still not updated). Prior: 2026-12-05 (Texiri 5 days overdue). Prior: 2026-12-04 (nightly consolidation; no new project inputs since 2026-12-02; Texiri kickoff now 4 days overdue; Kuber CRM still not updated). Prior: 2026-12-03 (nightly consolidation; no new project inputs since 2026-12-02; Texiri kickoff now 3 days overdue; Kuber CRM still not updated). Prior: 2026-12-02 (nightly consolidation; Kuber Finance outcome reported by Umesh — see Open Discrepancies; Texiri kickoff still overdue). Prior: 2026-12-01 (nightly; no project-file changes). Prior: 2026-11-30 (nightly consolidation) (Umesh confirmed all three Open Discrepancies below — SSVInfra closed, Jaguar Villa Phase 1 closed, Saurabh Divekar on hold — and onboarded a new client, Texiri Solutions)
 
 ---
 
@@ -133,7 +133,7 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 | Total Deals / Prospects | 6 (Kumaraswamy, Sahu Saurabh, Santosh Kulkarni, Chetan Kulkarni, Anand Hiremath, Kuber Finance) |
 | Pending Action Items | 6 (SeedWise/Suraj: share product list, added 2026-11-30; Texiri: collect official + personal email, kickoff was due Mon 2026-11-30 — OVERDUE, no completion recorded; Kuber Finance: confirm invoice/onboarding and update HubSpot to closed-won; Santosh: set follow-up date; Chetan: set follow-up date; Aparna ji: outreach for referral terms) |
 | Ageing Action Groups (no update since 2026-09-09, or no follow-up date) | 2 (Santosh Kulkarni, Chetan Kulkarni) |
-| Explicitly Overdue Delivery Deadlines | 1 (Texiri build kickoff, due 2026-11-30; no completion recorded as of 2026-12-01) |
+| Explicitly Overdue Delivery Deadlines | 1 (Texiri build kickoff, due 2026-11-30; no completion recorded as of 2026-12-06 — 6 days overdue) |
 | Overdue Scheduled-Outcome Capture | 0 (Kumaraswamy review item retired with the closed deal) |
 
 **Deal-stage reconciliation:** `projects/anand-hiremath.md`, `projects/aitomate-systems.md`, and `context/clients.md` were aligned to the stages above on 2026-11-29. On any future conflict, this file governs until a new live CRM update is available.
@@ -169,7 +169,7 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 
 ## Open Discrepancies
 
-**2026-12-05 nightly:** No new inputs since 2026-12-02 (project files last modified 2026-12-03; git pull clean). Carried forward items (1)–(7) from 2026-12-03. Ageing: Texiri kickoff 5 days overdue (due 2026-11-30); Kuber Finance closed-won 4 days with CRM/invoice still open; SeedWise product list (Suraj) pending 5 days; Santosh/Chetan Kulkarni have no update since 2026-09-09 (87 days) and no follow-up date — set a date or close them. Upcoming: Gmail "Send as" SMTP ends January 2027 — migrate before then.
+**2026-12-06 nightly:** No new inputs since 2026-12-02 (project files last modified 2026-12-03; git pull clean; working tree clean). Carried forward items (1)–(7) from 2026-12-03, still open. Ageing: Texiri kickoff 6 days overdue (due 2026-11-30); Kuber Finance closed-won 5 days (accepted 2026-12-01) with HubSpot/invoice/onboarding still open; SeedWise product list (Suraj) pending 6 days; Santosh/Chetan Kulkarni no update since 2026-09-09 (88 days), no follow-up date — set a date or close them. Vault hygiene: `projects/showcase.md` remains root-owned (not writable by the sync user) with stale 2026-09-07 metrics. Upcoming: Gmail "Send as" SMTP ends January 2027 — about 4 weeks out after 2026-12-06 — migrate before then.
 
 **2026-12-04 nightly:** No new inputs in project files or this file since 2026-12-02. Carried forward unchanged: items (1)–(7) from 2026-12-03 below. Ageing: Texiri kickoff 4 days overdue; Kuber Finance closed-won 3 days with CRM/invoice still open; Santosh/Chetan follow-up dates unset.
 
