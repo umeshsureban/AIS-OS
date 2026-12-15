@@ -2,7 +2,7 @@
 
 This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code, and Codex.
 
-**Last Updated:** 2026-12-14 (nightly consolidation; no new client inputs since 2026-12-02; git sync picked up weekly review W51 only; Texiri kickoff 14 days overdue; Kuber CRM still not updated). Prior: 2026-12-13 (nightly; Texiri 13 days overdue). Header trimmed to one prior entry per W51 review; full history lives in git log.
+**Last Updated:** 2026-12-15 (nightly consolidation; no new client inputs since 2026-12-02; Texiri kickoff 15 days overdue; Kuber CRM still not updated). Daily nightly entries 2026-11-30 → 2026-12-14 consolidated into one carried-items block on 2026-12-15; full history lives in git log.
 
 ---
 
@@ -50,7 +50,6 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 - **Location:** Australia
 - **Company:** Education SaaS
 - **Email:** anandp.hiremath@gmail.com; anandp.hiremath@googlemail.com
-- **Phone:** +61 415 181 698
 - **Deal Stage:** CLOSED LOST in HubSpot (confirmed 2026-11-29; two deal records, both closedlost since 2026-09-29).
 - **Status:** Demo video sent; offer not accepted. No active follow-up.
 - **Reconciliation:** `projects/anand-hiremath.md` and `context/clients.md` were aligned to this stage on 2026-10-29. This file stays the authority until a new live CRM update is available.
@@ -133,7 +132,7 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 | Total Deals / Prospects | 6 (Kumaraswamy, Sahu Saurabh, Santosh Kulkarni, Chetan Kulkarni, Anand Hiremath, Kuber Finance) |
 | Pending Action Items | 6 (SeedWise/Suraj: share product list, added 2026-11-30; Texiri: collect official + personal email, kickoff was due Mon 2026-11-30 — OVERDUE, no completion recorded; Kuber Finance: confirm invoice/onboarding and update HubSpot to closed-won; Santosh: set follow-up date; Chetan: set follow-up date; Aparna ji: outreach for referral terms) |
 | Ageing Action Groups (no update since 2026-09-09, or no follow-up date) | 2 (Santosh Kulkarni, Chetan Kulkarni) |
-| Explicitly Overdue Delivery Deadlines | 1 (Texiri build kickoff, due 2026-11-30; no completion recorded as of 2026-12-14 — 14 days overdue) |
+| Explicitly Overdue Delivery Deadlines | 1 (Texiri build kickoff, due 2026-11-30; no completion recorded as of 2026-12-15 — 15 days overdue) |
 | Overdue Scheduled-Outcome Capture | 0 (Kumaraswamy review item retired with the closed deal) |
 
 **Deal-stage reconciliation:** `projects/anand-hiremath.md`, `projects/aitomate-systems.md`, and `context/clients.md` were aligned to the stages above on 2026-11-29. On any future conflict, this file governs until a new live CRM update is available.
@@ -153,7 +152,7 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
   - `apps@aitomate.cloud` → `maya.aitomate@gmail.com` (reserved for Play Store publishing for AITOmate/clients)
   - Cloudflare displays the second address as `mayaai@aitomate.cloud`; email addresses are case-insensitive.
 - **Catch-all:** Disabled.
-- **Gmail outbound:** “Send as” is enabled for `Aitomate <info@aitomate.cloud>`.
+- **Gmail outbound:** "Send as" is enabled for `Aitomate <info@aitomate.cloud>`.
 - **Default Gmail sender:** Remains `maya.aitomate@gmail.com`.
 - **Outbound validation:** A test to `umesh.sureban@gmail.com` succeeded and displayed `Aitomate <info@aitomate.cloud>` as the sender.
 - **Validation limitation:** Gmail deduplicated the sent and received test into one message, so independent SPF/DKIM/DMARC results were not exposed through the connected Maya account.
@@ -163,39 +162,31 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
   - `stanley.ns.cloudflare.com`
 - **DNS recovery backup:** `C:\Users\DELL\Documents\Codex\2026-09-18\chec\outputs\aitomate-cloud-dns-backup.json`
 - **Credential handling:** The Gmail app password was not stored or displayed.
-- **Migration deadline:** Gmail's third-party “Send as” SMTP method is temporary and is expected to end in January 2027. Migrate outbound mail to Google Workspace or a dedicated SMTP provider before then.
+- **Migration deadline:** Gmail's third-party "Send as" SMTP method is temporary and is expected to end in January 2027. Migrate outbound mail to Google Workspace or a dedicated SMTP provider before then.
 
 ---
 
 ## Open Discrepancies
 
-**2026-12-14 nightly:** Git sync clean (HEAD 17b167c; `git pull --rebase --autostash` succeeded this run). Only new input: `decisions/weekly-review-2026-W51.md`; no project-file changes since 2026-12-06. Ageing as of 2026-12-14: Texiri kickoff 14 days overdue (due 2026-11-30), official + personal email still missing (requested 2026-11-28, 16 days); Kuber Finance closed-won 13 days (accepted 2026-12-01), HubSpot stage/invoice/onboarding open; SeedWise product list (Suraj) pending 14 days, primary email still conflicting (darshan.gunagaa@ vs agrosaathi.it@); Santosh/Chetan Kulkarni no update since 2026-09-09 (96 days), no follow-up date — set a date or close as Not Live; Aparna ji referral-terms outreach not started (15 days). Vault-hygiene flags carried: (a) alan.md outcome conflict; (b) jaguar-villa.md KYC bill item and ss-vinfra.md documentation item under closed status; (c) projects/showcase.md root-owned with 2026-09-07 metrics; (d) context/clients.md still lists Kuber as New lead and omits Sahu Saurabh, Santosh, Chetan; (e) decisions/log.md last entry 2026-11-04; connections.md last full refresh 2026-10-28. Upcoming: Gmail "Send as" SMTP ends January 2027 (~2–4 weeks out) — migrate before then.
+**2026-12-15 nightly (consolidated):** Git pull clean (HEAD df94329; no commits since the 2026-12-14 nightly). No new client inputs since 2026-12-02; project files unchanged since 2026-12-06 reconciliation. Ageing as of 2026-12-15:
 
-**2026-12-13 nightly:** No new inputs since 2026-12-02 (git pull clean; working tree clean; project files unchanged since 2026-12-06). Ageing as of 2026-12-13: Texiri kickoff 13 days overdue (due 2026-11-30), official + personal email still missing (requested 2026-11-28, 15 days); Kuber Finance closed-won 12 days (accepted 2026-12-01), HubSpot stage/invoice/onboarding open; SeedWise product list (Suraj) pending 13 days; Santosh/Chetan Kulkarni no update since 2026-09-09 (95 days), no follow-up date; Aparna ji referral-terms outreach not started (14 days). Carried forward: vault-hygiene flags (a)–(c) from 2026-12-08 (Alan outcome conflict; Jaguar/SSVInfra legacy items; showcase.md root-owned with 2026-09-07 metrics); Jaguar Villa KYC bill item unverified. Upcoming: Gmail "Send as" SMTP ends January 2027 (~3 weeks out) — migrate before then.
+1. **Texiri kickoff** — OVERDUE 15 days (due 2026-11-30). Official + personal email still missing (requested 2026-11-28, 17 days). No `projects/texiri.md` exists.
+2. **Kuber Finance** — closed-won 14 days (accepted 2026-12-01). HubSpot stage, invoice and onboarding still open; `projects/aitomate-systems.md` and `context/clients.md` still show New lead.
+3. **SeedWise** — Suraj's product list pending 15 days. Primary email still conflicting (darshan.gunagaa@ vs agrosaathi.it@).
+4. **Santosh / Chetan Kulkarni** — no update since 2026-09-09 (97 days), no follow-up date. Set a date or close as Not Live.
+5. **Aparna ji** — referral-terms outreach not started (16 days).
+6. **Jaguar Villa KYC electricity-bill request** — unverified; confirm if still needed.
 
-**2026-12-12 nightly:** No new inputs since 2026-12-02 (project files unchanged since 2026-12-06). Ageing as of 2026-12-12: Texiri kickoff 12 days overdue (due 2026-11-30), official + personal email still missing (requested 2026-11-28, 14 days); Kuber Finance closed-won 11 days (accepted 2026-12-01), HubSpot stage/invoice/onboarding open; SeedWise product list (Suraj) pending 12 days; Santosh/Chetan Kulkarni no update since 2026-09-09 (94 days), no follow-up date — set a date or close them; Aparna ji referral-terms outreach not started (since 2026-11-29). Sync: `git pull --rebase --autostash` fails on this host with "Cannot rebase onto multiple branches"; `git fetch origin` + `git merge --ff-only origin/main` worked (HEAD was already at origin/main, c43bbed). Carried forward: vault-hygiene flags (a)–(c) from 2026-12-08 and Jaguar Villa KYC bill item (7). Upcoming: Gmail "Send as" SMTP ends January 2027 (about 3 weeks out) — migrate before then.
+Vault-hygiene flags (carried, unchanged):
+- (a) `projects/alan.md` reads "Status: Closed" but its sales-process line still says "Converting via WhatsApp" — conflicts with MEMORY.md "closed, no conversion". Confirm outcome.
+- (b) `projects/jaguar-villa.md` and `projects/ss-vinfra.md` still carry legacy action items (engagement review, KYC bill, client documentation) under closed status — confirm or retire.
+- (c) `projects/showcase.md` is root-owned (not writable by the sync user) with stale 2026-09-07 metrics (4 active / 3 closed / 6 pipeline vs. 3 / 5 / 6 here). Needs root fix.
+- (d) `context/clients.md` still lists Kuber as New lead and omits Sahu Saurabh, Santosh, Chetan.
+- (e) `decisions/log.md` last entry 2026-11-04; `connections.md` last full refresh 2026-10-28.
 
-**2026-12-10 nightly:** No new inputs since 2026-12-02 (git pull clean; project files unchanged since 2026-12-06 reconciliation). Carried forward: items (1)–(7) from 2026-12-03 and vault-hygiene flags (a)–(c) from 2026-12-08, all still open. Ageing as of 2026-12-10: Texiri kickoff 10 days overdue (due 2026-11-30), official + personal email still missing; Kuber Finance closed-won 9 days (accepted 2026-12-01), HubSpot stage/invoice/onboarding open; SeedWise product list (Suraj) pending 10 days; Santosh/Chetan Kulkarni no update since 2026-09-09 (92 days), no follow-up date — set a date or close them. Upcoming: Gmail "Send as" SMTP ends January 2027 (~3 weeks out) — migrate before then.
+Upcoming: Gmail "Send as" SMTP for `info@aitomate.cloud` ends January 2027 — migrate outbound before then.
 
-**2026-12-09 nightly:** No new inputs since 2026-12-02 (git pull clean; project files unchanged). Ageing as of 2026-12-09: Texiri kickoff 9 days overdue (due 2026-11-30), official + personal email still missing; Kuber Finance closed-won 8 days (accepted 2026-12-01), HubSpot stage/invoice/onboarding open; SeedWise product list (Suraj) pending 9 days; Santosh/Chetan Kulkarni no update since 2026-09-09 (91 days), no follow-up date. Carried forward: vault-hygiene flags (a)–(c) from 2026-12-08 (Alan outcome conflict; Jaguar/SSVInfra legacy items; showcase.md root-owned with 2026-09-07 metrics). Upcoming: Gmail "Send as" SMTP ends January 2027 (~3–4 weeks out) — migrate before then.
-
-**2026-12-08 nightly:** No new inputs since 2026-12-02 (git pull clean; project files unchanged since 2026-12-06 reconciliation). Carried forward items (1)–(7) from 2026-12-03, still open. Ageing as of 2026-12-08: Texiri kickoff 8 days overdue (due 2026-11-30), official + personal email still missing; Kuber Finance closed-won 7 days (accepted 2026-12-01), HubSpot stage/invoice/onboarding open; SeedWise product list (Suraj) pending 8 days; Santosh/Chetan Kulkarni no update since 2026-09-09 (90 days), no follow-up date. New vault-hygiene flags: (a) `projects/alan.md` reads "Status: Closed" but its sales-process line still says "Converting via WhatsApp" — conflicts with MEMORY.md "closed, no conversion"; confirm outcome. (b) `projects/jaguar-villa.md` and `projects/ss-vinfra.md` still carry legacy action items (engagement review, client documentation) under closed status — confirm or retire. (c) `projects/showcase.md` still root-owned with 2026-09-07 metrics (4 active / 3 closed / 6 pipeline vs. 3 / 5 / 6 here). Upcoming: Gmail "Send as" SMTP ends January 2027 — migrate before then.
-
-**2026-12-07 nightly:** No new inputs since 2026-12-02 (git pull clean; working tree clean). Carried forward items (1)–(7) from 2026-12-03, unchanged. Ageing as of 2026-12-07: Texiri kickoff 7 days overdue (due 2026-11-30), official + personal email still missing; Kuber Finance closed-won 6 days (accepted 2026-12-01), HubSpot stage, invoice and onboarding still open; SeedWise product list (Suraj) pending 7 days; Santosh/Chetan Kulkarni no update since 2026-09-09 (89 days), no follow-up date — set a date or close them. Upcoming: Gmail Send-as SMTP ends January 2027 (about 4 weeks out) — migrate before then.
-
-**2026-12-06 nightly:** No new inputs since 2026-12-02 (project files last modified 2026-12-03; git pull clean; working tree clean). Carried forward items (1)–(7) from 2026-12-03, still open. Ageing: Texiri kickoff 6 days overdue (due 2026-11-30); Kuber Finance closed-won 5 days (accepted 2026-12-01) with HubSpot/invoice/onboarding still open; SeedWise product list (Suraj) pending 6 days; Santosh/Chetan Kulkarni no update since 2026-09-09 (88 days), no follow-up date — set a date or close them. Vault hygiene: `projects/showcase.md` remains root-owned (not writable by the sync user) with stale 2026-09-07 metrics. Upcoming: Gmail "Send as" SMTP ends January 2027 — about 4 weeks out after 2026-12-06 — migrate before then.
-
-**2026-12-04 nightly:** No new inputs in project files or this file since 2026-12-02. Carried forward unchanged: items (1)–(7) from 2026-12-03 below. Ageing: Texiri kickoff 4 days overdue; Kuber Finance closed-won 3 days with CRM/invoice still open; Santosh/Chetan follow-up dates unset.
-
-**2026-12-03 nightly:** No new inputs in project files or this file since 2026-12-02. Carried forward: (1) Kuber Finance CRM/invoice/onboarding; (2) Texiri kickoff OVERDUE (due 2026-11-30) and official + personal email still missing (requested 2026-11-28); (3) SeedWise product list (Suraj) pending since 2026-11-30; (4) Santosh/Chetan Kulkarni follow-up dates unset; (5) Aparna ji referral-terms outreach not started; (6) `projects/showcase.md` root-owned with 2026-09-07 metrics; (7) Jaguar Villa KYC bill unverified. Upcoming: Gmail "Send as" SMTP expected to end January 2027 — migrate before then.
-
-**2026-12-02 nightly:** (1) Kuber Finance: Umesh reports closed-won (₹5L + GST, accepted 2026-12-01), but HubSpot still shows appointment scheduled and `projects/aitomate-systems.md` still says New lead — CRM and vault need updating; moved from Open Leads to Active Clients above. (2) Texiri kickoff (due 2026-11-30) still has no completion record; official + personal email still missing. (3) SeedWise product list (Suraj) still pending. (4) Santosh/Chetan Kulkarni follow-up dates still unset. (5) Still open from 2026-11-30: showcase.md metrics stale and root-owned; no `projects/texiri.md`; Jaguar Villa KYC bill request unverified.
-
-**2026-12-01 nightly:** Texiri kickoff (due 2026-11-30) has no completion record; Texiri official + personal email still not in vault. SeedWise product list (Suraj) still pending. Santosh/Chetan Kulkarni follow-up dates still unset. Open items (1)–(3) from 2026-11-30 remain open.
-
-None open from 2026-11-28 — all three flagged in the 2026-11-28 nightly run (SSVInfra, Jaguar Villa, Saurabh Divekar) were confirmed by Umesh on 2026-11-29 and resolved above.
-
-**2026-11-30 nightly:** Project files jaguar-villa, ss-vinfra, saurabh-divekar, kumaraswamy, seedwise reconciled to this file (stale status lines updated). Still open for Umesh: (1) `projects/showcase.md` is root-owned and its metrics are dated 2026-09-07 (shows 4 active / 3 closed / 6 pipeline; this file shows 2 / 5 / 6); (2) no `projects/texiri.md` exists for the new Texiri client; (3) Jaguar Villa KYC electricity-bill request in its project file is unverified — confirm if still needed.
+---
 
 ## Lessons Learned
 
@@ -205,6 +196,7 @@ None open from 2026-11-28 — all three flagged in the 2026-11-28 nightly run (S
 - Host VPS root crontab is populated; Hermes application jobs run through the internal Docker scheduler, not Linux cron
 - Hermes cron jobs must be explicitly pinned after a global provider/model change or drift protection skips them to prevent unintended spend
 - Hermes cron model policy: Luna for lightweight checks/reminders, Terra for multi-tool business workflows, the meeting-intelligence pipeline runs on the Claude subscription provider (`sonnet`, pinned 2026-10-29) because Sol is rejected by the Codex ChatGPT route; do not use Astra for scheduled jobs
+- Git sync: `git pull --rebase --autostash` failed on this host once ("Cannot rebase onto multiple branches") on 2026-12-12; fallback `git fetch origin` + `git merge --ff-only origin/main` worked. Pull succeeded cleanly on 2026-12-15.
 
 ### Communication
 - Address Umesh ji as "Umesh ji" — never "Sir Ji" or "Surji"
