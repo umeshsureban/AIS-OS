@@ -2,7 +2,7 @@
 
 This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code, and Codex.
 
-**Last Updated:** 2026-12-15 (nightly consolidation; no new client inputs since 2026-12-02; Texiri kickoff 15 days overdue; Kuber CRM still not updated). Daily nightly entries 2026-11-30 → 2026-12-14 consolidated into one carried-items block on 2026-12-15; full history lives in git log.
+**Last Updated:** 2026-12-16 (nightly consolidation; no new client inputs since 2026-12-02; Texiri kickoff 16 days overdue; Kuber CRM still not updated). Daily nightly entries 2026-11-30 → 2026-12-14 consolidated into one carried-items block on 2026-12-15; full history lives in git log.
 
 ---
 
@@ -132,7 +132,7 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 | Total Deals / Prospects | 6 (Kumaraswamy, Sahu Saurabh, Santosh Kulkarni, Chetan Kulkarni, Anand Hiremath, Kuber Finance) |
 | Pending Action Items | 6 (SeedWise/Suraj: share product list, added 2026-11-30; Texiri: collect official + personal email, kickoff was due Mon 2026-11-30 — OVERDUE, no completion recorded; Kuber Finance: confirm invoice/onboarding and update HubSpot to closed-won; Santosh: set follow-up date; Chetan: set follow-up date; Aparna ji: outreach for referral terms) |
 | Ageing Action Groups (no update since 2026-09-09, or no follow-up date) | 2 (Santosh Kulkarni, Chetan Kulkarni) |
-| Explicitly Overdue Delivery Deadlines | 1 (Texiri build kickoff, due 2026-11-30; no completion recorded as of 2026-12-15 — 15 days overdue) |
+| Explicitly Overdue Delivery Deadlines | 1 (Texiri build kickoff, due 2026-11-30; no completion recorded as of 2026-12-16 — 16 days overdue) |
 | Overdue Scheduled-Outcome Capture | 0 (Kumaraswamy review item retired with the closed deal) |
 
 **Deal-stage reconciliation:** `projects/anand-hiremath.md`, `projects/aitomate-systems.md`, and `context/clients.md` were aligned to the stages above on 2026-11-29. On any future conflict, this file governs until a new live CRM update is available.
@@ -168,13 +168,13 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 
 ## Open Discrepancies
 
-**2026-12-15 nightly (consolidated):** Git pull clean (HEAD df94329; no commits since the 2026-12-14 nightly). No new client inputs since 2026-12-02; project files unchanged since 2026-12-06 reconciliation. Ageing as of 2026-12-15:
+**2026-12-16 nightly (consolidated):** Git pull clean (HEAD fa75d97; 2026-12-15 nightly is latest). No new client inputs since 2026-12-02; project files unchanged since 2026-12-06 reconciliation. Ageing as of 2026-12-16:
 
-1. **Texiri kickoff** — OVERDUE 15 days (due 2026-11-30). Official + personal email still missing (requested 2026-11-28, 17 days). No `projects/texiri.md` exists.
-2. **Kuber Finance** — closed-won 14 days (accepted 2026-12-01). HubSpot stage, invoice and onboarding still open; `projects/aitomate-systems.md` and `context/clients.md` still show New lead.
-3. **SeedWise** — Suraj's product list pending 15 days. Primary email still conflicting (darshan.gunagaa@ vs agrosaathi.it@).
-4. **Santosh / Chetan Kulkarni** — no update since 2026-09-09 (97 days), no follow-up date. Set a date or close as Not Live.
-5. **Aparna ji** — referral-terms outreach not started (16 days).
+1. **Texiri kickoff** — OVERDUE 16 days (due 2026-11-30). Official + personal email still missing (requested 2026-11-28, 18 days). No `projects/texiri.md` exists.
+2. **Kuber Finance** — closed-won 15 days (accepted 2026-12-01). HubSpot stage, invoice and onboarding still open; `projects/aitomate-systems.md` and `context/clients.md` still show New lead.
+3. **SeedWise** — Suraj's product list pending 16 days. Primary email still conflicting (darshan.gunagaa@ vs agrosaathi.it@).
+4. **Santosh / Chetan Kulkarni** — no update since 2026-09-09 (98 days), no follow-up date. Set a date or close as Not Live.
+5. **Aparna ji** — referral-terms outreach not started (17 days).
 6. **Jaguar Villa KYC electricity-bill request** — unverified; confirm if still needed.
 
 Vault-hygiene flags (carried, unchanged):
@@ -196,6 +196,7 @@ Upcoming: Gmail "Send as" SMTP for `info@aitomate.cloud` ends January 2027 — m
 - Host VPS root crontab is populated; Hermes application jobs run through the internal Docker scheduler, not Linux cron
 - Hermes cron jobs must be explicitly pinned after a global provider/model change or drift protection skips them to prevent unintended spend
 - Hermes cron model policy: Luna for lightweight checks/reminders, Terra for multi-tool business workflows, the meeting-intelligence pipeline runs on the Claude subscription provider (`sonnet`, pinned 2026-10-29) because Sol is rejected by the Codex ChatGPT route; do not use Astra for scheduled jobs
+- Nightly consolidation runs as a cron session where `execute_code` is blocked; read project files with `read_file` (one call per file, batched in parallel) and use `terminal` for git.
 - Git sync: `git pull --rebase --autostash` failed on this host once ("Cannot rebase onto multiple branches") on 2026-12-12; fallback `git fetch origin` + `git merge --ff-only origin/main` worked. Pull succeeded cleanly on 2026-12-15.
 
 ### Communication
