@@ -2,7 +2,7 @@
 
 This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code, and Codex.
 
-**Last Updated:** 2026-12-20 (nightly consolidation; no new client inputs since 2026-12-02; Texiri kickoff 20 days overdue; Kuber CRM still not updated, 19 days since acceptance). Daily nightly entries 2026-11-30 → 2026-12-14 consolidated into one carried-items block on 2026-12-15; full history lives in git log.
+**Last Updated:** 2026-12-21 (nightly consolidation; no new client inputs since 2026-12-02; Texiri kickoff 21 days overdue; Kuber CRM still not updated, 20 days since acceptance).
 
 ---
 
@@ -168,14 +168,16 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 
 ## Open Discrepancies
 
-**2026-12-20 nightly (consolidated):** Git pull clean (HEAD 42261f4; 2026-12-19 nightly is latest). No new client inputs since 2026-12-02; project files unchanged since 2026-12-06 reconciliation. Ageing as of 2026-12-20:
+**2026-12-21 nightly (consolidated):** Git pull clean (HEAD 69c52b0; picked up weekly review `decisions/weekly-review-2026-W52.md` and a sync snapshot). No new client inputs since 2026-12-02; project files unchanged since 2026-12-06 reconciliation. Ageing as of 2026-12-21:
 
-1. **Texiri kickoff** — OVERDUE 20 days (due 2026-11-30). Official + personal email still missing (requested 2026-11-28, 22 days). No `projects/texiri.md` exists.
-2. **Kuber Finance** — closed-won 19 days (accepted 2026-12-01). HubSpot stage, invoice and onboarding still open; `projects/aitomate-systems.md` and `context/clients.md` still show New lead.
-3. **SeedWise** — Suraj's product list pending 20 days. Primary email still conflicting (darshan.gunagaa@ vs agrosaathi.it@).
-4. **Santosh / Chetan Kulkarni** — no update since 2026-09-09 (102 days), no follow-up date. Set a date or close as Not Live.
-5. **Aparna ji** — referral-terms outreach not started (21 days).
-6. **Jaguar Villa KYC electricity-bill request** — unverified; confirm if still needed.
+1. **Texiri kickoff** — OVERDUE 21 days (due 2026-11-30). Official + personal email still missing (requested 2026-11-28, 23 days). No `projects/texiri.md` exists.
+2. **Kuber Finance** — closed-won 20 days (accepted 2026-12-01). HubSpot stage, invoice and onboarding still open; `projects/aitomate-systems.md` and `context/clients.md` still show New lead.
+3. **SeedWise** — Suraj's product list pending 21 days. Primary email still conflicting (darshan.gunagaa@ vs agrosaathi.it@).
+4. **Santosh / Chetan Kulkarni** — no update since 2026-09-09 (103 days), no follow-up date. Set a date or close as Not Live.
+5. **Aparna ji** — referral-terms outreach not started (22 days).
+6. **Decision log** — `decisions/log.md` last entry 2026-11-04 (47 days stale); unlogged items listed in W52 review.
+7. **Nightly sync gap** — no commit on 2026-12-17 (per W52 review); cause unverified.
+8. **Jaguar Villa KYC electricity-bill request** — unverified; confirm if still needed.
 
 Vault-hygiene flags (carried, unchanged):
 - (a) `projects/alan.md` reads "Status: Closed" but its sales-process line still says "Converting via WhatsApp" — conflicts with MEMORY.md "closed, no conversion". Confirm outcome.
@@ -184,7 +186,7 @@ Vault-hygiene flags (carried, unchanged):
 - (d) `context/clients.md` still lists Kuber as New lead and omits Sahu Saurabh, Santosh, Chetan.
 - (e) `decisions/log.md` last entry 2026-11-04; `connections.md` last full refresh 2026-10-28.
 
-Upcoming: Gmail "Send as" SMTP for `info@aitomate.cloud` ends January 2027 — migrate outbound before then.
+Upcoming: Gmail "Send as" SMTP for `info@aitomate.cloud` ends January 2027 — migrate outbound before then. Also open: `projects/showcase.md` is root-owned (stale 2026-09-07 metrics); `.git.broken/` holds 34 loose objects.
 
 ---
 
