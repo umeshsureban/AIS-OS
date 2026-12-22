@@ -175,11 +175,11 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 3. **SeedWise** — Suraj's product list pending 22 days. Primary email still conflicting (darshan.gunagaa@ vs agrosaathi.it@).
 4. **Santosh / Chetan Kulkarni** — no update since 2026-09-09 (104 days), no follow-up date. Set a date or close as Not Live.
 5. **Aparna ji** — referral-terms outreach not started (23 days).
-
-**2026-12-21 nightly (prior):** Git pull clean (HEAD 69c52b0; picked up weekly review `decisions/weekly-review-2026-W52.md` and a sync snapshot). Project files unchanged since 2026-12-06 reconciliation.
 6. **Decision log** — `decisions/log.md` last entry 2026-11-04 (47 days stale); unlogged items listed in W52 review.
 7. **Nightly sync gap** — no commit on 2026-12-17 (per W52 review); cause unverified.
 8. **Jaguar Villa KYC electricity-bill request** — unverified; confirm if still needed.
+
+**2026-12-21 nightly (prior):** Git pull clean (HEAD 69c52b0; picked up weekly review `decisions/weekly-review-2026-W52.md` and a sync snapshot). Project files unchanged since 2026-12-06 reconciliation.
 
 Vault-hygiene flags (carried, unchanged):
 - (a) `projects/alan.md` reads "Status: Closed" but its sales-process line still says "Converting via WhatsApp" — conflicts with MEMORY.md "closed, no conversion". Confirm outcome.
