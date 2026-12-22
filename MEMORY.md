@@ -2,7 +2,7 @@
 
 This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code, and Codex.
 
-**Last Updated:** 2026-12-21 (nightly consolidation; no new client inputs since 2026-12-02; Texiri kickoff 21 days overdue; Kuber CRM still not updated, 20 days since acceptance).
+**Last Updated:** 2026-12-22 (nightly consolidation; no new client inputs since 2026-12-02; Texiri kickoff 22 days overdue; Kuber CRM still not updated, 21 days since acceptance).
 
 ---
 
@@ -168,13 +168,15 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 
 ## Open Discrepancies
 
-**2026-12-21 nightly (consolidated):** Git pull clean (HEAD 69c52b0; picked up weekly review `decisions/weekly-review-2026-W52.md` and a sync snapshot). No new client inputs since 2026-12-02; project files unchanged since 2026-12-06 reconciliation. Ageing as of 2026-12-21:
+**2026-12-22 nightly (consolidated):** Git pull clean; no new commits since e47f446 (2026-12-21 nightly). No new client inputs since 2026-12-02. Ageing as of 2026-12-22:
 
-1. **Texiri kickoff** — OVERDUE 21 days (due 2026-11-30). Official + personal email still missing (requested 2026-11-28, 23 days). No `projects/texiri.md` exists.
-2. **Kuber Finance** — closed-won 20 days (accepted 2026-12-01). HubSpot stage, invoice and onboarding still open; `projects/aitomate-systems.md` and `context/clients.md` still show New lead.
-3. **SeedWise** — Suraj's product list pending 21 days. Primary email still conflicting (darshan.gunagaa@ vs agrosaathi.it@).
-4. **Santosh / Chetan Kulkarni** — no update since 2026-09-09 (103 days), no follow-up date. Set a date or close as Not Live.
-5. **Aparna ji** — referral-terms outreach not started (22 days).
+1. **Texiri kickoff** — OVERDUE 22 days (due 2026-11-30). Official + personal email still missing (requested 2026-11-28, 24 days). No `projects/texiri.md` exists.
+2. **Kuber Finance** — closed-won 21 days (accepted 2026-12-01). HubSpot stage, invoice and onboarding still open; `projects/aitomate-systems.md` and `context/clients.md` still show New lead.
+3. **SeedWise** — Suraj's product list pending 22 days. Primary email still conflicting (darshan.gunagaa@ vs agrosaathi.it@).
+4. **Santosh / Chetan Kulkarni** — no update since 2026-09-09 (104 days), no follow-up date. Set a date or close as Not Live.
+5. **Aparna ji** — referral-terms outreach not started (23 days).
+
+**2026-12-21 nightly (prior):** Git pull clean (HEAD 69c52b0; picked up weekly review `decisions/weekly-review-2026-W52.md` and a sync snapshot). Project files unchanged since 2026-12-06 reconciliation.
 6. **Decision log** — `decisions/log.md` last entry 2026-11-04 (47 days stale); unlogged items listed in W52 review.
 7. **Nightly sync gap** — no commit on 2026-12-17 (per W52 review); cause unverified.
 8. **Jaguar Villa KYC electricity-bill request** — unverified; confirm if still needed.
