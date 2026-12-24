@@ -2,7 +2,7 @@
 
 This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code, and Codex.
 
-**Last Updated:** 2026-12-22 (nightly consolidation; no new client inputs since 2026-12-02; Texiri kickoff 22 days overdue; Kuber CRM still not updated, 21 days since acceptance).
+**Last Updated:** 2026-12-24 (nightly consolidation; no new client inputs since 2026-12-02; Texiri kickoff 24 days overdue; Kuber CRM still not updated, 23 days since acceptance).
 
 ---
 
@@ -167,6 +167,18 @@ This file is the shared memory layer for all AI tools: Hermes Agent, Claude Code
 ---
 
 ## Open Discrepancies
+
+**2026-12-24 nightly:** Git pull clean (HEAD c686c56, 2026-12-22 consolidation; no new commits since). No new client inputs since 2026-12-02. Ageing as of 2026-12-24:
+
+1. **Texiri kickoff** — OVERDUE 24 days (due 2026-11-30). Official + personal email still missing (requested 2026-11-28, 26 days). No `projects/texiri.md` exists.
+2. **Kuber Finance** — closed-won 23 days (accepted 2026-12-01). HubSpot stage, invoice and onboarding still open.
+3. **SeedWise** — Suraj's product list pending 24 days. Primary email still conflicting (darshan.gunagaa@ vs agrosaathi.it@).
+4. **Santosh / Chetan Kulkarni** — no update since 2026-09-09 (106 days), no follow-up date. Set a date or close as Not Live.
+5. **Aparna ji** — referral-terms outreach not started (25 days).
+6. **Decision log** — `decisions/log.md` last entry 2026-11-04 (50 days stale).
+7. **Nightly sync** — last consolidation commit c686c56 (2026-12-22); no 2026-12-23 commit recorded.
+8. **Jaguar Villa KYC electricity-bill request** — unverified; confirm if still needed.
+9. **Project file drift** — `projects/aitomate-systems.md` still lists Kuber as New lead; `projects/showcase.md` metrics stale (2026-09-07).
 
 **2026-12-22 nightly (consolidated):** Git pull clean; no new commits since e47f446 (2026-12-21 nightly). No new client inputs since 2026-12-02. Ageing as of 2026-12-22:
 
